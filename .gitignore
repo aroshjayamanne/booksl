@@ -1,0 +1,17 @@
+# Virtual environment
+bookslvenv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables - NEVER commit this
+.env
+
+# VS Code settings
+.vscode/
+
+# OS garbage
+.DS_Store
+Thumbs.db
